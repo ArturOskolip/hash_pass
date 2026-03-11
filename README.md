@@ -1,4 +1,5 @@
-How to use:
-write in terminal 'node your_file_name.js'
-write passord 
-if password don`t exist in file 'password.txt' it will save your password and hash it
+Як використовувати:
+напишіть у терміналі 'node your_file_name.js'
+напишіть пароль
+якщо пароль не існує у файлі 'password.txt', він збереже ваш пароль та хешуватиме його
+
